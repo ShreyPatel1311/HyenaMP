@@ -1,0 +1,9 @@
+# Install PyTorch first (CUDA 12.1 build used in the study):
+#   pip install torch==2.2.1 --index-url https://download.pytorch.org/whl/cu121
+# then the rest, with the matching PyG extension wheels:
+#   pip install -r requirements.txt -f https://data.pyg.org/whl/torch-2.2.0+cu121.html
+torch_geometric==2.5.1
+torch_scatter
+torch_cluster
+numpy<2
+ase
